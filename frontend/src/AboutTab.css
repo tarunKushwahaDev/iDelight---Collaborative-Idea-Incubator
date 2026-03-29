@@ -1,0 +1,55 @@
+.about-tab {
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 16px;
+  max-width: 600px;
+  margin: 80px auto 32px auto;
+  padding: 32px 28px;
+  box-shadow: 0 4px 32px rgba(30, 60, 114, 0.10);
+  color: #222;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.about-tab h2 {
+  text-align: center;
+  color: #1976d2;
+  margin-bottom: 24px;
+  font-size: 2rem;
+}
+
+.about-tab ul {
+  margin: 18px 0 18px 20px;
+  padding: 0;
+  list-style-type: disc;
+}
+
+.about-tab li {
+  margin-bottom: 12px;
+}
+
+.about-tab strong {
+  color: #1976d2;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+  margin: 0;
+  padding: 0;
+}
+.nav-links li button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-weight: 500;
+  font-size: 1.08rem;
+  opacity: 0.85;
+  cursor: pointer;
+  transition: opacity 0.2s, border-bottom 0.2s;
+  padding: 8px 16px;
+}
+.nav-links li button.active,
+.nav-links li button:hover {
+  opacity: 1;
+  border-bottom: 2px solid #1976d2;
+}

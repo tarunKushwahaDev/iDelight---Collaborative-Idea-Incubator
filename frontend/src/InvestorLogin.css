@@ -1,0 +1,78 @@
+.investor-login-form {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 12px #e0e0e0;
+  padding: 2rem;
+  max-width: 400px;
+  margin: 0 auto;
+}
+.investor-login-form h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+.input-group {
+  margin-bottom: 1rem;
+}
+.input-group label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: 500;
+}
+.input-group input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #bdbdbd;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+.password-wrapper {
+  display: flex;
+  align-items: center;
+}
+.show-hide {
+  margin-left: 0.5rem;
+  background: #f1f1f1;
+  border: none;
+  padding: 0.4rem 0.7rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.forgot-register {
+  margin-bottom: 1rem;
+  text-align: right;
+  font-size: 0.95em;
+}
+.forgot-register a {
+  color: #1976d2;
+  text-decoration: none;
+}
+.error {
+  color: #d32f2f;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+.login-btn {
+  width: 100%;
+  padding: 0.7rem;
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+.social-login {
+  text-align: center;
+}
+.social-btn {
+  margin: 0 0.5rem;
+  padding: 0.5rem 1.2rem;
+  border: none;
+  border-radius: 4px;
+  background: #f1f1f1;
+  color: #333;
+  cursor: pointer;
+}
+.social-btn.google { color: #db4437; }
+.social-btn.linkedin { color: #0077b5; }
